@@ -32,4 +32,4 @@ Text Detection
 Green box: ground truth
 Red box: prediction
 Demo Video & Results
-演示视频和完整实验结果：https://pan.baidu.com/s/1e_TeyAPeNdUal2Zoo0WZvQ?pwd=bjtu 提取码: bjtu
+
